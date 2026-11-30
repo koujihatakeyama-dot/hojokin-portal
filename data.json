@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-30",
- "updated_at": "2026-11-30 03:27",
+ "updated_at": "2026-11-30 12:01",
  "items": [
   {
    "id": "maff_2026_tsuyoi_3",
@@ -3226,6 +3226,40 @@
    "source": "maff",
    "added_at": "2026-11-25T13:41:12+09:00",
    "last_updated": "2026-11-25（自動取得）"
+  },
+  {
+   "id": "auto_nousan261130_1902html",
+   "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちかんしょ生産性向上支援事業（でん粉原料用かんしょ産地対策事業）の4次公募について",
+   "organization": "農林水産省",
+   "target_roles": [],
+   "prefecture": "全国",
+   "category": "その他",
+   "application_period": "2026-11-30 ～ 2026-12-18",
+   "official_url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-2.html",
+   "summary": null,
+   "steps": null,
+   "documents": null,
+   "pending": true,
+   "source": "maff",
+   "added_at": "2026-11-30T12:01:32+09:00",
+   "last_updated": "2026-11-30（自動取得）"
+  },
+  {
+   "id": "auto_nousan261130_1901html",
+   "title": "令和8年度（令和7年度補正）畑作物産地生産体制確立・強化緊急対策事業のうちさとうきび生産性向上緊急支援事業の4次公募について",
+   "organization": "農林水産省",
+   "target_roles": [],
+   "prefecture": "全国",
+   "category": "その他",
+   "application_period": "2026-11-30 ～ 2026-12-18",
+   "official_url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261130_190-1.html",
+   "summary": null,
+   "steps": null,
+   "documents": null,
+   "pending": true,
+   "source": "maff",
+   "added_at": "2026-11-30T12:01:32+09:00",
+   "last_updated": "2026-11-30（自動取得）"
   }
  ]
 }
