@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "updated_at": "2026-12-25 01:58",
+ "updated_at": "2026-12-25 10:58",
  "items": [
   {
    "id": "maff_2026_tsuyoi_3",
@@ -3315,6 +3315,23 @@
    "source": "maff",
    "added_at": "2026-12-22T04:38:36+09:00",
    "last_updated": "2026-12-22（自動取得）"
+  },
+  {
+   "id": "auto_nousan261225_1301html",
+   "title": "令和8年度麦類供給円滑化事業（令和7年度補正予算）に係る公募について",
+   "organization": "農林水産省",
+   "target_roles": [],
+   "prefecture": "全国",
+   "category": "その他",
+   "application_period": "2026-12-25 ～ 2027-01-15",
+   "official_url": "https://www.maff.go.jp/j/supply/hozyo/nousan/261225_130-1.html",
+   "summary": null,
+   "steps": null,
+   "documents": null,
+   "pending": true,
+   "source": "maff",
+   "added_at": "2026-12-25T10:58:32+09:00",
+   "last_updated": "2026-12-25（自動取得）"
   }
  ]
 }
